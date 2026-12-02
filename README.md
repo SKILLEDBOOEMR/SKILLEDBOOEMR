@@ -1,112 +1,59 @@
-<div align="center">
+# 👋 Hi, I'm Warren Winarko
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · skilledbooemr</sub></p>
-<h1>Warren Winarko</h1>
-<h2>Backend or systems engineer</h2>
-<p>Upcoming Juniour Developer</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Indonesia, Surabaya</sub></p>
-<p><a href="https://github.com/skilledbooemr">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/88526186?u=296e489acae3b868064cc825478b59427e5e7690&amp;v=4" width="180" alt="Warren Winarko GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
+Student builder at **APU** who loves turning AI ideas into things that actually run: voice companions, computer-control agents, and games.
 
-<h2>What teams can evaluate quickly</h2>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Python · Java</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>7 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>35 contributions · 22 active days</p></td>
-</tr>
-</table>
+---
 
-<p><sub>Upcoming Juniour Developer</sub></p>
+## 🚀 Featured Projects
 
-<h2>Proof at a glance</h2>
+### 🔧 APU Resolve — AI Maintenance Reporting Platform
+Built for the APU Hackathon (*Intelligent Automation and Digital Transformation*).
+Students snap a photo of a campus issue, GPS and text are attached, and AI classifies severity, priority and the right repair team. Admins get a live dashboard and automatic emails to the matching team.
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>7</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>35</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+- **Stack:** FastAPI · Gemini SDK · Supabase · React/JS · Shapely (building geofencing)
+- **Highlights:** mobile-first reporting, AI photo + text analysis, automated team routing
+- 🌐 [Live demo](https://apufixit.netlify.app) · 🎥 [Demo video](https://www.youtube.com/watch?v=H12P769bHhM)
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=skilledbooemr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F88526186%3Fu%3D296e489acae3b868064cc825478b59427e5e7690%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=skilledbooemr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F88526186%3Fu%3D296e489acae3b868064cc825478b59427e5e7690%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Warren Winarko GitHub proof metrics" />
-</picture>
-</p>
+### 🎙️ Leo — Voice AI Companion
+A 24/7 voice companion with its own personality, wake word and long-term memory.
 
-<h2>Selected work</h2>
+- **Stack:** Python · OpenRouter · Whisper large-v3 · Fish / Chatterbox TTS · ChromaDB
+- **Highlights:** speech input, screen and camera vision, memory recall by similarity with a recency blend, change-triggered "eye" to cut API calls
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=skilledbooemr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F88526186%3Fu%3D296e489acae3b868064cc825478b59427e5e7690%26v%3D4&repos=skilledbooemr%2Fapu-smart-maintenance%2Cskilledbooemr%2FPW_fishing%2Cskilledbooemr%2FSignalHive%2Cskilledbooemr%2FServeCtl&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=skilledbooemr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F88526186%3Fu%3D296e489acae3b868064cc825478b59427e5e7690%26v%3D4&repos=skilledbooemr%2Fapu-smart-maintenance%2Cskilledbooemr%2FPW_fishing%2Cskilledbooemr%2FSignalHive%2Cskilledbooemr%2FServeCtl&v=recruiter-projects-1&mode=dark" width="100%" alt="Warren Winarko selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/SKILLEDBOOEMR/apu-smart-maintenance">apu-smart-maintenance</a></h3>
-<p>A selected public project.</p>
-<p><sub>Python · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/SKILLEDBOOEMR/apu-smart-maintenance">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+### 🖱️ Hands — AI PC Control Worker
+Gives a chatbot the ability to operate a Windows PC from a plain-language goal.
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/SKILLEDBOOEMR/PW_fishing">PW_fishing</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/SKILLEDBOOEMR/SignalHive">SignalHive</a></h3><p>SignalHive collets large scale of data Reddit discussion data and transform into a structured market insights. By tracking ticker mentions, sentiment</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/SKILLEDBOOEMR/ServeCtl">ServeCtl</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
-</tr>
-</table>
+- **Stack:** Python · OpenRouter · uiautomation · pyautogui · strict JSON schema outputs
+- **Highlights:** hybrid approach (UI automation first, vision as fallback), numbered UI-element map for the model, `run_worker(task_description, max_steps)` loop
 
-<h2>Technical toolkit</h2>
+### 🥊 AI Boxing Arena *(in progress)*
+A multiplayer game where two players each write a prompt and their AI fighters battle it out.
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=skilledbooemr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F88526186%3Fu%3D296e489acae3b868064cc825478b59427e5e7690%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=skilledbooemr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F88526186%3Fu%3D296e489acae3b868064cc825478b59427e5e7690%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Warren Winarko technology stack" />
-</picture>
-</p>
+- **Design:** an LLM sets each fighter's strategy every few seconds while a code controller throws the punches in a real-time loop
 
-<table width="100%">
-<tr>
-<td width="50%" align="center"><strong>Python</strong><br /><sub>95% of public code</sub></td>
-<td width="50%" align="center"><strong>Java</strong><br /><sub>5% of public code</sub></td>
-</tr>
-</table>
+---
 
-<h2>Consistency signal</h2>
+## 🧪 Experiments & Ideas
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=skilledbooemr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F88526186%3Fu%3D296e489acae3b868064cc825478b59427e5e7690%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=skilledbooemr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F88526186%3Fu%3D296e489acae3b868064cc825478b59427e5e7690%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Warren Winarko contribution activity" />
-</picture>
-</p>
+- 🔮 **DIY Hologram** — Pepper's ghost pyramid and head-tracked parallax on a Raspberry Pi 3B+
+- 🌸 **Anime Companion Bot** — a personal AI companion built from an anime transcript, running 24/7 via API
 
-<hr />
+---
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/skilledbooemr">GitHub</a></td>
-</tr>
-</table>
+## 📊 GitHub Stats
 
-<p align="center"><sub>Warren Winarko · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+
+---
+
+## 📫 Reach Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
