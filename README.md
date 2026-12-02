@@ -16,19 +16,20 @@ Student builder at **APU** who loves turning AI ideas into things that actually 
 <tr>
 <td width="50%">
 
-[![Companion-AI](https://github-readme-stats.vercel.app/api/pin/?username=SKILLEDBOOEMR&repo=Companion-AI&theme=tokyonight)](https://github.com/SKILLEDBOOEMR/Companion-AI)
+[![Companion-AI](https://img.shields.io/badge/Companion--AI-View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/SKILLEDBOOEMR/Companion-AI)
 
 </td>
 <td width="50%">
 
-[![apu-smart-maintenance](https://github-readme-stats.vercel.app/api/pin/?username=SKILLEDBOOEMR&repo=apu-smart-maintenance&theme=tokyonight)](https://github.com/SKILLEDBOOEMR/apu-smart-maintenance)
+[![APU Smart Maintenance](https://img.shields.io/badge/APU_Smart_Maintenance-View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/SKILLEDBOOEMR/apu-smart-maintenance)
+
 
 </td>
 </tr>
 <tr>
 <td colspan="2">
 
-[![Python-Accounting-Offline-Online-App](https://github-readme-stats.vercel.app/api/pin/?username=SKILLEDBOOEMR&repo=Python-Accounting-Offline-Online-App&theme=tokyonight)](https://github.com/SKILLEDBOOEMR/Python-Accounting-Offline-Online-App)
+[![Accounting App](https://img.shields.io/badge/Accounting_App-View_Repo-181717?style=for-the-badge&logo=github)](https://github.com/SKILLEDBOOEMR/Python-Accounting-Offline-Online-App)
 
 </td>
 </tr>
