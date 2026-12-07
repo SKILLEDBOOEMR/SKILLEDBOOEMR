@@ -55,6 +55,7 @@ An accounting app built in Python that works both offline and online.
 ##  Currently Exploring
 
 -  **Hands** — an AI worker that lets a chatbot operate a Windows PC (UI automation first, vision as fallback)
+-  **AI central management** — an AI that manages through different module , basically MCP
 -  **AI Boxing Arena** — a multiplayer game where each player's prompt drives an AI fighter
 -  **DIY Hologram** — Pepper's ghost pyramid on a Raspberry Pi 3B+
 -  **Central Brain to control my daily life
